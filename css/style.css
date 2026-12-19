@@ -1,0 +1,104 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+}
+
+section .nav-tabs .nav-link {
+  font-weight: 500;
+}
+
+section .tab-content img {
+  object-fit: cover;
+  height: 200px;
+}
+
+
+/* Navbar */
+.navbar-brand {
+  font-weight: bold;
+}
+
+.banner-img {
+  width: 100%;       /* keep full width */
+  height: 50vh;      /* set height to 50% of viewport height */
+  object-fit: cover; /* cover container without distortion */
+}
+
+
+/* Hero Carousel */
+.hero img {
+  width: 100%;       /* keep full width */
+  height: 65vh;      /* set height to 50% of viewport height */
+  object-fit: cover; /* cover container without distortion */
+}
+
+
+
+.carousel-caption {
+  background: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.carousel-caption h2 {
+  font-size: 2rem;
+  color: #fff;
+}
+
+.carousel-caption p {
+  color: #ddd;
+}
+
+
+
+/* Featured Section */
+.featured h2 {
+  color: #0b6623;
+  font-weight: bold;
+}
+
+.card h3 {
+  color: #0b6623;
+}
+
+.btn-success {
+  background-color: #0b6623;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #0a5a1d;
+}
+
+/* Gallery */
+.gallery img {
+  transition: transform 0.3s ease;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Contact Form */
+.contact-form label {
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+}
+
+  .hyper-link {
+    color: #ffffff; /* white by default */
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+
+  .hyper-link:hover {
+    color: #0d6efd; /* Bootstrap blue on hover */
+    text-decoration: underline; /* optional, looks like a normal link */
+  }
